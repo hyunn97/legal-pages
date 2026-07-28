@@ -11,26 +11,33 @@
   <body>
     <a class="skip-link" href="#main">본문으로 바로가기</a>
     <header class="site-header">
-      <div class="header-inner">
-        <p class="eyebrow">QUIT SMOKE TO BUY CAR · LEGAL</p>
-        <h1>이용약관</h1>
-        <p class="lead">
-          “금연하면 차도 사겠다” 앱의 기능과 이용 조건을 설명합니다.
-        </p>
-        <nav class="document-nav" aria-label="법적 고지">
-          <a href="../privacy/">개인정보처리방침</a>
-          <a href="./" aria-current="page">이용약관</a>
-          <a href="../account-deletion/">계정 및 데이터 삭제</a>
-        </nav>
-      </div>
+      <a class="brand" href="../privacy/" aria-label="금연하면 차도 사겠다 개인정보처리방침">
+        <span class="brand-mark" aria-hidden="true">금</span>
+        <span>금연하면 차도 사겠다</span>
+      </a>
+      <nav class="document-nav" aria-label="문서 내비게이션">
+        <a href="../privacy/">개인정보</a>
+        <a href="./" aria-current="page">이용약관</a>
+        <a href="../account-deletion/">데이터 삭제</a>
+      </nav>
     </header>
 
-    <main id="main" class="page-shell">
-      <article class="document">
-        <div class="document-meta">
-          <span>앱: 금연하면 차도 사겠다</span>
-        </div>
+    <main id="main" class="document-main">
+      <div class="container document-layout">
+        <aside class="document-hero">
+          <p class="eyebrow">Personal Planet</p>
+          <h1>이용약관</h1>
+          <p class="document-meta">금연하면 차도 사겠다</p>
+          <p>
+            “금연하면 차도 사겠다” 앱의 기능과 이용 조건을 설명합니다.
+          </p>
+          <div class="document-actions">
+            <a class="button secondary" href="../privacy/">개인정보처리방침 보기</a>
+            <a class="button secondary" href="../account-deletion/">데이터 삭제 안내</a>
+          </div>
+        </aside>
 
+        <article class="document-card">
         <nav class="toc" aria-label="목차">
           <strong>목차</strong>
           <ol>
@@ -270,10 +277,18 @@
           </p>
         </section>
       </article>
+      </div>
     </main>
 
     <footer class="site-footer">
-      <p>금연하면 차도 사겠다 · 법적 고지</p>
+      <div class="container footer-inner">
+        <p>&copy; Personal Planet.</p>
+        <div>
+          <a href="../privacy/">개인정보처리방침</a>
+          <a href="./">이용약관</a>
+          <a href="../account-deletion/">데이터 삭제</a>
+        </div>
+      </div>
     </footer>
   </body>
 </html>
