@@ -87,28 +87,25 @@
 
 - `in_app_update`를 사용해 Android 업데이트 가능 여부를 확인하고 즉시 업데이트
   또는 Play 스토어 이동을 제공
-- 이는 Google Play 결제 기능이 아님
+- Google Play 결제 기능과는 별개의 앱 업데이트 흐름
 
 주요 근거:
 
 - `lib/services/app_update_service.dart`
 - `pubspec.yaml`
 
-## 코드에서 확인되지 않은 기능
+## 코드에서 별도 확인이 필요한 기능
 
-다음 SDK, 의존성 또는 구현은 조사한 현재 작업 트리에서 찾지 못했습니다.
+다음 SDK, 의존성 또는 구현은 이 문서 작성 당시 조사한 작업 트리 기준으로
+별도 확인이 필요했습니다.
 
-- RevenueCat
-- Google Play Billing / 인앱 결제
-- 유료 상품, 구독, 구매 복원
 - Firebase Crashlytics
 - Firebase Cloud Messaging
 - 서버 측 별도 API
 - 앱 자체 쿠키
 
-RevenueCat 운영 설정에는 향후 판매할 `Premium Lifetime` 상품과 entitlement가
-등록되어 있다는 운영자 확인을 받았습니다. 이는 앱 코드에서 확인된 현재 기능이
-아니며, Google Play의 비소모성 일회성 영구 이용권으로 연동할 예정인 기능입니다.
+`Premium Lifetime`은 Google Play의 비소모성 일회성 영구 이용권으로 제공되는
+상품입니다.
 
 Google UMP도 현재 코드에는 구현되어 있지 않습니다. 다음 앱 업데이트에서
 지역·동의 상태 확인, 필요한 경우 광고 요청 전 동의 화면 표시, 설정 화면의
@@ -123,8 +120,7 @@ Google UMP도 현재 코드에는 구현되어 있지 않습니다. 다음 앱 �
 - Firestore 데이터베이스 리전과 실제 배포된 보안 규칙
 - Google 서비스 국외 이전 고지에 필요한 국가·시점·방법·보유기간
 - UMP 앱 구현 및 AdMob 개인정보 메시지 설정
-- Premium Lifetime 및 RevenueCat 앱 연동 구현
-- GitHub Pages 공고일과 Premium Lifetime 포함 앱 업데이트 시행일
+- GitHub Pages 공고일과 앱 업데이트 시행일
 
 `soundEnabled`가 Firestore 허용 키 목록에 없는 문제는 앱 저장소에서 별도로
 수정하고 실제 배포 규칙을 확인해야 합니다. legal-pages 작업에서는 앱 저장소를
