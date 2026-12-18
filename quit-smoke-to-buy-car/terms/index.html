@@ -4,16 +4,31 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
-    <meta name="description" content="금연하면 차도 사겠다 앱 이용약관">
-    <title>이용약관 | 금연하면 차도 사겠다</title>
+    <meta name="description" content="금연모아 앱 이용약관">
+    <title>이용약관 | 금연모아</title>
     <link rel="stylesheet" href="../assets/legal.css">
+  <style>
+      .document-hero h1 {font-size:clamp(2rem,4.1vw,3.45rem);line-height:1.23;word-break:normal}
+      .document-card h2 {line-height:1.42}
+      .revision {background:#edf7f5;border-radius:10px;padding:20px;margin-bottom:16px}
+      .revision h2 {color:var(--brand-dark);font-size:1.18rem}
+      .revision .dates {display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.92rem;color:#264e4e;margin-bottom:10px}
+      .document-card details {margin-bottom:28px;scroll-margin-top:125px}
+      .document-card summary {padding:13px 15px;cursor:pointer;color:var(--brand-dark);border:1px solid var(--line);border-radius:8px;font-weight:700;line-height:1.55}
+      .document-card summary:focus-visible {outline:3px solid var(--brand);outline-offset:3px}
+      .document-card details[open] {border-bottom:2px solid var(--line);padding-bottom:22px}
+      .document-card details[open] summary {margin-bottom:18px}
+      .document-card .version {font-size:1.12rem;color:var(--brand-dark);font-weight:800;scroll-margin-top:125px}
+      .document-card section {scroll-margin-top:130px}
+      @media(max-width:640px){.document-card{padding:19px}.revision{padding:15px}.document-hero h1{font-size:clamp(1.72rem,8vw,2.3rem)}.document-card .toc ol{grid-template-columns:1fr}}
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main">본문으로 바로가기</a>
     <header class="site-header">
-      <a class="brand" href="../privacy/" aria-label="금연하면 차도 사겠다 개인정보처리방침">
+      <a class="brand" href="../privacy/" aria-label="금연모아 개인정보처리방침">
         <span class="brand-mark" aria-hidden="true">금</span>
-        <span>금연하면 차도 사겠다</span>
+        <span>금연모아</span>
       </a>
       <nav class="document-nav" aria-label="문서 내비게이션">
         <a href="../privacy/">개인정보</a>
@@ -27,10 +42,8 @@
         <aside class="document-hero">
           <p class="eyebrow">Personal Planet</p>
           <h1>이용약관</h1>
-          <p class="document-meta">금연하면 차도 사겠다</p>
-          <p>
-            “금연하면 차도 사겠다” 앱의 기능과 이용 조건을 설명합니다.
-          </p>
+          <p class="document-meta">금연모아</p>
+          <p>금연 기록과 절약 목표를 관리하는 방법, ‘평생 금연’의 구매 조건과 복원 절차를 안내합니다.</p>
           <div class="document-actions">
             <a class="button secondary" href="../privacy/">개인정보처리방침 보기</a>
             <a class="button secondary" href="../account-deletion/">데이터 삭제 안내</a>
@@ -38,27 +51,34 @@
         </aside>
 
         <article class="document-card">
-        <nav class="toc" aria-label="목차">
+        <div class="revision">
+          <h2>이용약관 개정 안내</h2>
+          <p class="dates"><span>공지일 <time datetime="2026-12-18">2026년 12월 18일</time></span><span>시행일 <time datetime="2027-01-18">2027년 1월 18일</time></span></p>
+          <p>‘금연하면 차도 사겠다’의 이름이 ‘금연모아’로 바뀝니다. 목표는 한 번에 하나씩 관리하며 공유 카드 편집은 무료입니다. 이전 지출은 잔액에서 빼지 않습니다. ‘평생 금연’의 광고 제거, 담배 그림 초기화, 구매 복원과 환불 절차를 안내합니다.</p>
+        </div>
+        <details id="previous">
+          <summary>2027년 1월 17일까지 적용되는 이용약관 보기</summary>
+          <nav class="toc" aria-label="이전 문서 목차">
           <strong>목차</strong>
           <ol>
-            <li><a href="#purpose">목적 및 운영자</a></li>
-            <li><a href="#service">서비스 내용</a></li>
-            <li><a href="#eligibility">이용 자격</a></li>
-            <li><a href="#account">Google 로그인과 백업</a></li>
-            <li><a href="#records">이용자 기록</a></li>
-            <li><a href="#ads">광고와 외부 서비스</a></li>
-            <li><a href="#premium">유료 기능</a></li>
-            <li><a href="#rules">이용자 의무</a></li>
-            <li><a href="#changes">서비스 변경·중단</a></li>
-            <li><a href="#disclaimer">건강 관련 고지</a></li>
-            <li><a href="#liability">책임의 제한</a></li>
-            <li><a href="#termination">이용 종료</a></li>
-            <li><a href="#law">준거법과 분쟁</a></li>
-            <li><a href="#notice">약관 변경 및 문의</a></li>
+            <li><a href="#previous-purpose">목적 및 운영자</a></li>
+            <li><a href="#previous-service">서비스 내용</a></li>
+            <li><a href="#previous-eligibility">이용 자격</a></li>
+            <li><a href="#previous-account">Google 로그인과 백업</a></li>
+            <li><a href="#previous-records">이용자 기록</a></li>
+            <li><a href="#previous-ads">광고와 외부 서비스</a></li>
+            <li><a href="#previous-premium">유료 기능</a></li>
+            <li><a href="#previous-rules">이용자 의무</a></li>
+            <li><a href="#previous-changes">서비스 변경·중단</a></li>
+            <li><a href="#previous-disclaimer">건강 관련 고지</a></li>
+            <li><a href="#previous-liability">책임의 제한</a></li>
+            <li><a href="#previous-termination">이용 종료</a></li>
+            <li><a href="#previous-law">준거법과 분쟁</a></li>
+            <li><a href="#previous-notice">약관 변경 및 문의</a></li>
           </ol>
         </nav>
 
-        <section id="purpose">
+        <section id="previous-purpose">
           <h2>제1조 목적 및 운영자</h2>
           <p>
             이 약관은 퍼스널 플래닛(Personal Planet, 대표자 송명현, 이하
@@ -72,7 +92,7 @@
           </p>
         </section>
 
-        <section id="service">
+        <section id="previous-service">
           <h2>제2조 서비스 내용</h2>
           <p>앱은 다음 기능을 제공합니다.</p>
           <ul>
@@ -90,7 +110,7 @@
           </p>
         </section>
 
-        <section id="eligibility">
+        <section id="previous-eligibility">
           <h2>제3조 이용 자격</h2>
           <p>
             앱은 만 14세 이상인 이용자를 대상으로 합니다. 관련 법령상
@@ -98,7 +118,7 @@
           </p>
         </section>
 
-        <section id="account">
+        <section id="previous-account">
           <h2>제4조 Google 로그인과 클라우드 백업</h2>
           <ol>
             <li>
@@ -120,7 +140,7 @@
           </ol>
         </section>
 
-        <section id="records">
+        <section id="previous-records">
           <h2>제5조 이용자 기록과 데이터 관리</h2>
           <ol>
             <li>
@@ -149,7 +169,7 @@
           </ol>
         </section>
 
-        <section id="ads">
+        <section id="previous-ads">
           <h2>제6조 광고와 외부 서비스</h2>
           <p>
             앱은 운영을 위해 Google AdMob 배너 광고를 표시할 수 있습니다.
@@ -165,7 +185,7 @@
           </p>
         </section>
 
-        <section id="premium">
+        <section id="previous-premium">
           <h2>제7조 Premium Lifetime 유료 기능</h2>
           <ol>
             <li>
@@ -186,7 +206,7 @@
           </p>
         </section>
 
-        <section id="rules">
+        <section id="previous-rules">
           <h2>제8조 이용자의 의무</h2>
           <p>이용자는 다음 행위를 해서는 안 됩니다.</p>
           <ul>
@@ -200,7 +220,7 @@
           </ul>
         </section>
 
-        <section id="changes">
+        <section id="previous-changes">
           <h2>제9조 서비스의 변경 및 중단</h2>
           <p>
             운영자는 품질 개선, 기술·정책 변화, 외부 서비스 변경 또는 불가피한
@@ -210,7 +230,7 @@
           </p>
         </section>
 
-        <section id="disclaimer">
+        <section id="previous-disclaimer">
           <h2>제10조 건강 관련 고지</h2>
           <p class="note">
             앱이 제공하는 신체 변화, 금연 기간 및 기타 건강 관련 내용은 일반적인
@@ -224,7 +244,7 @@
           </p>
         </section>
 
-        <section id="liability">
+        <section id="previous-liability">
           <h2>제11조 책임의 제한</h2>
           <ol>
             <li>
@@ -246,7 +266,7 @@
           </ol>
         </section>
 
-        <section id="termination">
+        <section id="previous-termination">
           <h2>제12조 이용 종료</h2>
           <p>
             이용자는 앱을 삭제하거나 Google 로그아웃을 통해 이용을 중단할 수
@@ -259,7 +279,7 @@
           </p>
         </section>
 
-        <section id="law">
+        <section id="previous-law">
           <h2>제13조 준거법과 분쟁 해결</h2>
           <p>
             이 약관은 대한민국 법률을 준거법으로 합니다. 운영자와 이용자 사이에
@@ -268,7 +288,7 @@
           </p>
         </section>
 
-        <section id="notice">
+        <section id="previous-notice">
           <h2>제14조 약관 변경 및 문의</h2>
           <p>
             약관이 변경되는 경우 앱 또는 이 페이지를 통해 변경 내용과 시행일을
@@ -281,6 +301,108 @@
             문의 이메일:
             <a href="mailto:personalplanet.apps@gmail.com">personalplanet.apps@gmail.com</a>
           </p>
+        </section>
+        </details>
+        <p class="version" id="revised">2027년 1월 18일부터 적용되는 이용약관</p>
+        <nav class="toc" aria-label="개정 문서 목차">
+          <strong>목차</strong>
+          <ol>
+            <li><a href="#purpose">목적과 운영자</a></li>
+            <li><a href="#service">금연 기록과 목표 관리</a></li>
+            <li><a href="#eligibility">이용 연령과 시작 방법</a></li>
+            <li><a href="#account">Google 로그인과 백업·복원</a></li>
+            <li><a href="#records">절약액과 공유 카드</a></li>
+            <li><a href="#ads">광고와 담배 그림 초기화</a></li>
+            <li><a href="#premium">‘평생 금연’ 구매와 복원</a></li>
+            <li><a href="#rules">이용자가 지켜야 할 사항</a></li>
+            <li><a href="#changes">서비스 변경과 중단</a></li>
+            <li><a href="#disclaimer">건강 정보의 이용</a></li>
+            <li><a href="#liability">운영자의 책임</a></li>
+            <li><a href="#termination">이용 종료와 정보 삭제</a></li>
+            <li><a href="#law">준거법과 분쟁 해결</a></li>
+            <li><a href="#notice">약관 변경과 문의</a></li>
+          </ol>
+        </nav>
+        <section id="purpose">
+          <h2>제1조 목적과 운영자</h2>
+          <p>이 약관은 퍼스널 플래닛(Personal Planet, 대표 송명현)이 제공하는 금연모아(이전 이름 ‘금연하면 차도 사겠다’)의 이용 조건과 이용자 및 운영자의 권리·의무를 정합니다.</p>
+        </section>
+
+        <section id="service">
+          <h2>제2조 금연 기록과 목표 관리</h2>
+          <p>담배 생각이 날 때 금연 버튼을 눌러 담배 그림을 부수고, 금연 달력에서 날짜별 기록을 확인할 수 있습니다. 수동으로 금연을 기록한 뒤 5분 동안 버튼을 더 눌러도 금연 횟수와 절약액이 추가로 쌓이지 않습니다. ‘자동 적립’을 켜면 설정한 흡연 정보를 기준으로 날짜별 금연 개비 수와 절약액이 기록됩니다. 자동 적립 중에도 금연 버튼으로 추가 기록을 남길 수 있습니다.</p>
+          <p>절약액으로 이루고 싶은 목표는 한 번에 하나씩 설정할 수 있습니다. 달성한 목표는 보관함에 남기고 사진을 추가할 수 있습니다. 공유 카드의 표시 항목을 바꾸고 공유하는 기능은 무료입니다. Android에서는 홈 화면 위젯으로 금연 현황을 볼 수 있습니다.</p>
+          <p>이전 버전에서 작성한 지출 내역은 앱에 표시하지 않으며 잔액 계산에도 반영하지 않습니다. 기기에 남아 있는 이전 자료는 백업과 복원에 포함될 수 있습니다.</p>
+        </section>
+
+        <section id="eligibility">
+          <h2>제3조 이용 연령과 시작 방법</h2>
+          <p>금연모아는 만 14세 이상이 이용할 수 있습니다. 미성년자는 관련 법령에 따라 법정대리인의 동의가 필요한 경우 동의를 받아야 합니다.</p>
+          <p>초기 설정을 마친 뒤 이용약관에 동의하고 개인정보처리방침을 확인하면 앱을 시작할 수 있습니다. 일반 앱 사용 분석과 금연 행동 분석은 각각 선택 사항입니다. ‘전체 동의하기’를 누르면 두 분석 항목도 함께 선택됩니다. 두 항목을 모두 해제해도 앱 기능을 이용할 수 있습니다.</p>
+        </section>
+
+        <section id="account">
+          <h2>제4조 Google 로그인과 백업·복원</h2>
+          <p>로그인 없이 기기에 기록을 저장할 수 있습니다. 다른 기기로 기록을 옮기거나 별도로 백업하려면 Google 계정으로 로그인한 뒤 ‘기록 저장하기’를 선택하세요.</p>
+          <p>‘기록 저장하기’는 기존 원격 백업을 현재 기기의 기록으로 대체합니다. ‘기록 불러오기’는 기기의 기록을 원격 백업으로 대체합니다. 실행하기 전에 계정과 기록을 확인해 주세요. 목표 사진과 분석 동의 설정은 금연모아의 기록 백업에 포함되지 않습니다.</p>
+          <p>기기 교체·고장, 앱 삭제 또는 기록 덮어쓰기로 백업하지 않은 기록을 잃을 수 있습니다. 중요한 사진은 별도로 보관하고 기기와 계정의 접근 수단을 안전하게 관리해 주세요.</p>
+        </section>
+
+        <section id="records">
+          <h2>제5조 절약액과 공유 카드</h2>
+          <p>표시되는 절약액과 목표 진행률은 입력한 가격, 흡연량과 금연 기록으로 계산한 추정치입니다. 실제 통장에 돈이 적립되지는 않으며 현금으로 바꾸거나 출금할 수 없습니다.</p>
+          <p>공유 전에는 목표 이름, 사진, 절약액 등 공개할 내용을 확인해 주세요. 앱에서 원본을 삭제해도 외부로 보낸 카드가 회수되지는 않습니다.</p>
+        </section>
+
+        <section id="ads">
+          <h2>제6조 광고와 담배 그림 초기화</h2>
+          <p>무료로 이용하는 경우 보상형 광고를 보고 부서진 담배 그림을 초기화할 수 있습니다. 광고를 준비할 수 없거나 시청을 마치지 않아 보상이 확인되지 않으면 초기화가 제한될 수 있습니다.</p>
+          <p>그림을 초기화해도 기존 금연 기록과 절약액은 유지되며, 다음 수동 기록까지 남은 대기 시간은 줄어들지 않습니다. 광고 관련 선택이 필요한 경우 앱의 안내에 따라 설정을 변경할 수 있습니다.</p>
+        </section>
+
+        <section id="premium">
+          <h2>제7조 ‘평생 금연’ 구매와 복원</h2>
+          <p><strong>한 번 결제하면</strong> 앱의 모든 광고가 사라지고 부서진 담배 그림을 광고 없이 바로 초기화할 수 있습니다. ‘평생 금연’은 한 번만 구매하는 비소모성 상품으로, 정기 결제나 자동 갱신이 없습니다. 금연 성공을 보장하는 상품은 아닙니다.</p>
+          <p><strong>결제</strong>　구매 전 Google Play 또는 Apple App Store 결제 화면에서 가격과 통화를 확인해 주세요. 스토어에서 결제를 승인하고 구매 내역이 확인되면 혜택이 적용됩니다. 금연 기록 중 안내를 열거나 상품 설명을 보는 것만으로는 결제되지 않습니다.</p>
+          <p><strong>복원</strong>　앱을 다시 설치하거나 기기를 바꾼 경우 구매할 때 사용한 스토어 계정으로 로그인한 뒤 환경설정의 ‘평생 금연’에서 ‘구매 복원’을 선택하세요. 구매와 복원에는 인터넷 연결이 필요하며, RevenueCat을 통해 이용권을 확인합니다. Google Play와 Apple App Store 사이에서 구매 내역은 자동으로 이전되지 않습니다. 기록 백업용 Google 로그인과 구매 복원은 별개입니다.</p>
+          <p><strong>청약철회와 환불</strong>　관련 법령과 구매한 스토어의 절차에 따라 <a href="https://support.google.com/googleplay/answer/15574897?hl=ko">Google Play 환불 안내</a> 또는 <a href="https://support.apple.com/ko-kr/118223">Apple 환불 안내</a>에서 신청할 수 있습니다. 운영자에게도 문의할 수 있습니다. 환불이나 결제 취소가 확인되면 해당 구매에 따른 혜택이 종료될 수 있습니다. 앱이나 백업 계정을 삭제해도 구매가 자동으로 취소되지는 않습니다.</p>
+        </section>
+
+        <section id="rules">
+          <h2>제8조 이용자가 지켜야 할 사항</h2>
+          <p>다른 사람의 계정이나 정보를 허락 없이 사용하거나, 타인의 권리를 침해하는 사진을 공유하거나, 앱과 서버의 정상적인 운영을 방해해서는 안 됩니다. 관련 법령이 허용하는 범위를 넘어 앱을 복제·변조·역설계하거나 재배포해서는 안 됩니다.</p>
+        </section>
+
+        <section id="changes">
+          <h2>제9조 서비스 변경과 중단</h2>
+          <p>운영자는 서비스 개선, 기술 환경이나 스토어 정책의 변경 등으로 기능을 변경하거나 제공을 중단할 수 있습니다. 변경 내용과 적용 시점은 제14조의 공지 기준에 따라 알립니다. 유료 기능에 영향을 주는 경우에는 이용 방법과 필요한 조치를 함께 안내합니다.</p>
+        </section>
+
+        <section id="disclaimer">
+          <h2>제10조 건강 정보의 이용</h2>
+          <p>금연 기록과 신체 변화 안내는 금연을 돕기 위한 참고 정보입니다. 실제 건강 상태나 회복 과정은 개인마다 다릅니다. 앱은 의학적 진단이나 치료를 대신하지 않습니다. 건강 문제나 금단 증상에 관한 상담이 필요하면 의료기관 또는 전문기관에 문의하세요.</p>
+        </section>
+
+        <section id="liability">
+          <h2>제11조 운영자의 책임</h2>
+          <p>운영자는 안정적인 서비스 제공을 위해 노력합니다. 입력한 정보가 부정확하면 기록과 계산 결과가 실제와 다를 수 있습니다. 천재지변, 기기 고장, 통신 장애, 외부 서비스 중단 등으로 발생한 손해에 대해서는 운영자에게 책임이 없는 범위에서 관련 법령에 따라 책임이 제한될 수 있습니다. 이 약관은 법령에 따라 이용자에게 보장된 권리를 제한하지 않습니다.</p>
+        </section>
+
+        <section id="termination">
+          <h2>제12조 이용 종료와 정보 삭제</h2>
+          <p>앱을 삭제해 이용을 종료할 수 있습니다. 앱 삭제와 Google 로그아웃만으로는 백업 계정과 원격 기록이 삭제되지 않습니다. 삭제를 원하면 로그인에 사용한 이메일로 <a href="mailto:personalplanet.apps@gmail.com">personalplanet.apps@gmail.com</a>에 계정과 백업을 함께 삭제할지, 백업만 삭제할지 알려 주세요.</p>
+          <p>정보 처리와 삭제 범위는 <a href="../privacy/">개인정보처리방침</a>과 <a href="../account-deletion/">계정 및 데이터 삭제 안내</a>에서 확인할 수 있습니다.</p>
+        </section>
+
+        <section id="law">
+          <h2>제13조 준거법과 분쟁 해결</h2>
+          <p>이 약관에는 대한민국 법률을 적용합니다. 분쟁이 생기면 운영자와 이용자는 협의를 통해 해결하도록 노력하며, 소송이 필요한 경우 대한민국 민사소송법에 따른 관할법원에서 해결합니다.</p>
+        </section>
+
+        <section id="notice">
+          <h2>제14조 약관 변경과 문의</h2>
+          <p>약관이나 서비스가 변경되면 앱 또는 이 페이지에서 변경 내용과 시행일을 알립니다. 일반적인 변경은 시행 7일 전까지, 이용자에게 불리하거나 중요한 변경은 30일 전까지 공지합니다.</p>
+          <p>운영자 퍼스널 플래닛(Personal Planet) · 대표 송명현<br>문의 <a href="mailto:personalplanet.apps@gmail.com">personalplanet.apps@gmail.com</a></p>
         </section>
       </article>
       </div>
